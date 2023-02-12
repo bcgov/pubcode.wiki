@@ -1,1 +1,1 @@
-This Page Outlines overall architecture of the public code.
+This Page Outlines the Overall Architecture of the public code.
