@@ -1,1 +1,1 @@
-This Page Outlines the Overall Architecture of the public code.
+![](https://github.com/bcgov/public-code/blob/main/docs/pub-code.png)This Page Outlines the Overall Architecture of the public code.
