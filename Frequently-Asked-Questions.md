@@ -5,4 +5,14 @@
 - Complete the form. Use the field descriptions for additional information or references
 - Once complete, click on "Submit"
 - You can either click on "Download" or "Copy" for your product specific bcgovpubcode.yml file!
-- Finally add it to the root of your repo with the same name and it will be read during the next cycle! (Currently set to nightly)
+- Finally add it to the root of your repo with the same name and it will be read during the next cycle! (Currently nightly)
+
+## How do I update my bcgovpubcode.yml?
+- Navigate to https://public-code-prod-frontend.apps.silver.devops.gov.bc.ca
+- Click on "Edit"
+- Enter the link for the bcgovpubcode.yml you wish to edit (eg. https://github.com/bcgov/public-code/blob/main/bcgovpubcode.yml)
+- Click on "Submit"
+- Complete the form. Use the field descriptions for additional information or references
+- Once complete, click on "Submit"
+- You can either click on "Download" or "Copy" for your product specific bcgovpubcode.yml file!
+- Finally replace your current bcgovpubcode.yml with the updated file and it will be read and updated during the next cycle! (Currently nightly)
