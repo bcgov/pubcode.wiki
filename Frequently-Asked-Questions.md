@@ -16,3 +16,11 @@
 - Once complete, click on "Submit"
 - You can either click on "Download" or "Copy" for your product specific bcgovpubcode.yml file!
 - Finally replace your current bcgovpubcode.yml with the updated file and it will be read and updated during the next cycle! (Currently nightly)
+
+## How do I access the bcgov public-code data?
+- The api endpoint is accessible here: https://public-code-prod-backend.apps.silver.devops.gov.bc.ca/api/pub-code
+- Consumers are able to use an application of their choosing to present the data (eg. PowerBI)
+
+## I have a bcgovpubcode.yml; how do I know if it worked?
+- An easy way to tell is to navigate to the API endpoint and Ctl+F for your Product! https://public-code-prod-backend.apps.silver.devops.gov.bc.ca/api/pub-code
+
