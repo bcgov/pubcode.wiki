@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ## I don't have a bcgovpubcode.yml; how do I get started?
 
 - Navigate to https://public-code-prod-frontend.apps.silver.devops.gov.bc.ca
