@@ -22,5 +22,6 @@
 - Consumers are able to use an application of their choosing to present the data (eg. PowerBI)
 
 ## I have a bcgovpubcode.yml; how do I know if it worked?
+- Wait for a refresh cycle to update the data (Currently nightly)
 - An easy way to tell is to navigate to the API endpoint and Ctl+F for your Product! https://public-code-prod-backend.apps.silver.devops.gov.bc.ca/api/pub-code
 
