@@ -25,3 +25,5 @@
 - Wait for a refresh cycle to update the data (Currently nightly)
 - An easy way to tell is to navigate to the API endpoint and Ctl+F for your Product! https://pubcode-api.apps.silver.devops.gov.bc.ca/api/pub-code
 
+## PowerBI Dashboard (Azure IDIR protected)
+https://app.powerbi.com/groups/me/reports/201d58a7-e6ed-4bee-9cac-f2667a1a8cd7/ReportSection3d06b46eb06385d657ac?ctid=6fdb5200-3d0d-4a8a-b036-d3685e359adc
