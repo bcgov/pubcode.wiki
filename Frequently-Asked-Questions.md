@@ -26,4 +26,4 @@
 - An easy way to tell is to navigate to the API endpoint and Ctl+F for your Product! https://pubcode-api.apps.silver.devops.gov.bc.ca/api/pub-code
 
 ## PowerBI Dashboard
-https://app.powerbi.com/view?r=eyJrIjoiOGU4ZTY1YzctNzE3YS00YTE4LTkzYTYtZGEzMjI5NTVhNzJjIiwidCI6IjZmZGI1MjAwLTNkMGQtNGE4YS1iMDM2LWQzNjg1ZTM1OWFkYyJ9
+Click [here](https://app.powerbi.com/view?r=eyJrIjoiOGU4ZTY1YzctNzE3YS00YTE4LTkzYTYtZGEzMjI5NTVhNzJjIiwidCI6IjZmZGI1MjAwLTNkMGQtNGE4YS1iMDM2LWQzNjg1ZTM1OWFkYyJ9)
