@@ -10,7 +10,7 @@
 ## How do I update my bcgovpubcode.yml?
 - Navigate to [UI](https://pubcode.apps.silver.devops.gov.bc.ca/)
 - Click on "Edit"
-- Enter the link for the bcgovpubcode.yml you wish to edit (eg. https://github.com/bcgov/pubcode/blob/main/bcgovpubcode.yml)
+- Enter the link for the bcgovpubcode.yml you wish to edit ([example](https://github.com/bcgov/pubcode/blob/main/bcgovpubcode.yml))
 - Click on "Submit"
 - Complete the form. Use the field descriptions for additional information or references
 - Once complete, click on "Submit"
@@ -25,5 +25,4 @@
 - Wait for a refresh cycle to update the data (Currently nightly)
 - An easy way to tell is to navigate to the API endpoint and Ctl+F for your Product! [here](https://pubcode-api.apps.silver.devops.gov.bc.ca/api/pub-code)
 
-## PowerBI Dashboard
-Click [here](https://app.powerbi.com/view?r=eyJrIjoiOGU4ZTY1YzctNzE3YS00YTE4LTkzYTYtZGEzMjI5NTVhNzJjIiwidCI6IjZmZGI1MjAwLTNkMGQtNGE4YS1iMDM2LWQzNjg1ZTM1OWFkYyJ9)
+## [PowerBI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiOGU4ZTY1YzctNzE3YS00YTE4LTkzYTYtZGEzMjI5NTVhNzJjIiwidCI6IjZmZGI1MjAwLTNkMGQtNGE4YS1iMDM2LWQzNjg1ZTM1OWFkYyJ9)
