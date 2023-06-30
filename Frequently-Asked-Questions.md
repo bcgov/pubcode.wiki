@@ -1,6 +1,6 @@
 ## I don't have a bcgovpubcode.yml; how do I get started?
 
-- Navigate to [UI] (https://pubcode.apps.silver.devops.gov.bc.ca/)
+- Navigate to [UI](https://pubcode.apps.silver.devops.gov.bc.ca/)
 - Click on "New"
 - Complete the form. Use the field descriptions for additional information or references
 - Once complete, click on "Submit"
